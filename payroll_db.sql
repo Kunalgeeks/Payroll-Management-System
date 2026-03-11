@@ -14,8 +14,3 @@ CREATE TABLE `employees` (
   PRIMARY KEY (`emp_id`)
 );
 
--- Example data to show the teacher it works
-INSERT INTO `employees` VALUES 
-(101,'Rahul','IT',55000.00),
-(102,'Priya','HR',48000.00),
-(103,'Amit','Finance',60000.00);
